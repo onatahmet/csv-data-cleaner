@@ -2,7 +2,7 @@ import csv
 import logging
 import os
 from typing import Generator
-import logging_config
+from . import logging_config
 
 logla = logging.getLogger(__name__)
 

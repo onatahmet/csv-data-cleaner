@@ -23,3 +23,10 @@ data/processed/
 # OS
 .DS_Store
 Thumbs.db
+
+#mypy
+.mypy_cache/
+
+#test
+.pytest/
+.pytest_cache
